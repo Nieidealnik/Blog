@@ -641,7 +641,7 @@
       font-family: 'Caveat', cursive;
       font-size: 1.05rem;
       color: var(--ink-faded);
-      margin-bottom: 16px;
+      margin-bottom: 0;
     }
     .entry-link {
       display: inline-block;
@@ -676,13 +676,19 @@
     .footer { text-align: center; padding: 40px 0 50px; position: relative; }
     .footer-paper {
       background: white;
-      padding: 40px 24px;
+      padding: 32px 20px;
       box-shadow: 0 2px 8px rgba(0,0,0,0.04);
-      max-width: 500px;
+      max-width: 600px;
       margin: 0 auto;
       position: relative;
       transform: rotate(0.3deg);
       transition: transform 0.4s ease;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
     }
     .footer-paper:hover { transform: rotate(0deg); }
     .footer-paper::before {
@@ -691,6 +697,9 @@
       top: 6px; left: 6px; right: 6px; bottom: 6px;
       border: 1px solid rgba(139, 111, 71, 0.06);
       pointer-events: none;
+    }
+    @media (max-width: 480px) {
+      .footer-paper { gap: 8px; padding: 24px 16px; }
     }
 
     .social-btn {
@@ -701,7 +710,7 @@
       background: var(--paper);
       border: 1px solid var(--paper-shadow);
       border-radius: 50%;
-      margin-bottom: 16px;
+      margin-bottom: 0;
       transition: all 0.3s ease;
     }
     .social-btn:hover { transform: scale(1.1) rotate(5deg); box-shadow: 0 4px 12px rgba(0,0,0,0.06); }
@@ -713,15 +722,15 @@
       gap: 8px;
       background: linear-gradient(135deg, var(--wine), #6b3040);
       color: white;
-      padding: 12px 28px;
+      padding: 10px 22px;
       border-radius: 50px;
       font-family: 'Caveat', cursive;
-      font-size: 1.3rem;
+      font-size: 1.15rem;
       font-weight: 700;
       letter-spacing: 0.5px;
       box-shadow: 0 4px 15px rgba(139, 69, 87, 0.3), 0 0 0 3px rgba(255,255,255,0.5);
       transition: all 0.3s ease;
-      margin-bottom: 20px;
+      margin-bottom: 0;
       text-decoration: none;
       position: relative;
       overflow: hidden;
@@ -758,15 +767,15 @@
       display: inline-block;
       background: var(--ink);
       color: var(--paper);
-      padding: 12px 32px;
+      padding: 10px 20px;
       border-radius: 2px;
       font-family: 'Playfair Display', serif;
-      font-size: 0.8rem;
+      font-size: 0.7rem;
       font-weight: 600;
       letter-spacing: 2px;
       text-transform: uppercase;
       transition: all 0.3s ease;
-      margin-bottom: 20px;
+      margin-bottom: 0;
       box-shadow: 0 2px 6px rgba(0,0,0,0.1);
       position: relative;
       overflow: hidden;
@@ -1022,13 +1031,14 @@
           <img src="images/image-7.png" alt="Follow">
         </a>
 
+        <a href="https://forget-mnie-not.blogspot.com/" class="cta-btn">Czytaj więcej</a>
+
         <a href="https://www.blogger.com/followers/follow/4166412462164542819?hl=pl" class="follow-btn">
           <span class="heart">❤</span> Obserwuj mnie :)
         </a>
 
-        <a href="https://forget-mnie-not.blogspot.com/" class="cta-btn">Czytaj więcej</a>
-        <p class="copyright">© 2026 Basia. All rights reserved. Nieidealnik.</p>
       </div>
+      <p class="copyright" style="text-align:center; margin-top:20px;">© 2026 Basia. All rights reserved. Nieidealnik.</p>
     </footer>
 
   </div>
